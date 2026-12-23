@@ -1,5 +1,4 @@
-# Email Spam Detection — CN7050 Intelligent Systems
-
+# Email Spam Detection 
 An educational multi-agent email-text analysis prototype built with Streamlit, LangGraph, Hugging Face streaming, TF-IDF, Random Forest and an optional local Ollama LLM.
 
 ## Scope and safety
